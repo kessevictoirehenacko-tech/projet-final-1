@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeezerWave — Lecteur Musical</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">🎧 Deezer<span>Wave</span></div>
+      <form id="searchForm" class="search-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Rechercher un artiste, un titre, un album..."
+          value="Burna Boy"
+          required
+        />
+        <button type="submit">Rechercher</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Explore et écoute des extraits musicaux</h1>
+      <p>Propulsé par l'API Deezer — Clique sur une pochette pour écouter un extrait de 30 secondes.</p>
+    </section>
+
+    <div id="statusMessage" class="status"></div>
+    <section id="tracksGrid" class="tracks-grid"></section>
+  </main>
+
+  <!-- Lecteur audio fixe en bas -->
+  <footer id="playerBar" class="player-bar hidden">
+    <div class="container player-content">
+      <div class="now-playing">
+        <img id="playerCover" src="" alt="Pochette" />
+        <div>
+          <h4 id="playerTitle">Titre</h4>
+          <p id="playerArtist">Artiste</p>
+        </div>
+      </div>
+      <audio id="audioPlayer" controls></audio>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
